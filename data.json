@@ -742,6 +742,30 @@
     },
     {
       "slug": "",
+      "year": "2026",
+      "property": "Industrial lease renewal, Canton",
+      "subtitle": "Canton, MI",
+      "client": "Restaurant Technologies",
+      "client_industry": "",
+      "property_type": "Industrial",
+      "side": "Tenant",
+      "deal_type": "Lease Renewal",
+      "size": "17,116 SF",
+      "photos": [
+        "/uploads/deals/42600-executive-dr-canton.webp"
+      ],
+      "photo_alts": [
+        "42600 Executive Dr, Canton, MI, industrial building exterior"
+      ],
+      "services": [
+        "tenant-representation"
+      ],
+      "price": "",
+      "address": "42600 Executive Dr",
+      "rep_label": "Tenant Representation"
+    },
+    {
+      "slug": "",
       "year": "2024",
       "property": "Warehouse lease, Livonia",
       "subtitle": "Livonia, MI",
