@@ -947,13 +947,18 @@
       "side": "Buyer",
       "deal_type": "Sale",
       "size": "19,740 SF",
-      "photos": [],
+      "photos": [
+        "/uploads/deals/45700-port-st-plymouth-twp.webp"
+      ],
       "services": [
         "acquisition",
         "buyer-representation"
       ],
       "price": "$2,165,000",
-      "address": "45700 Port St"
+      "address": "45700 Port St",
+      "photo_alts": [
+        "45700 Port St, Plymouth Twp, building exterior"
+      ]
     },
     {
       "slug": "",
