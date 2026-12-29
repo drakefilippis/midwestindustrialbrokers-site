@@ -587,14 +587,19 @@
         "quote": "",
         "attribution": ""
       },
-      "photos": [],
+      "photos": [
+        "/uploads/deals/47495-clipper-st-plymouth-twp.webp"
+      ],
       "services": [
         "tenant-representation",
         "landlord-representation"
       ],
       "price": "",
       "address": "47495 Clipper St",
-      "property_type": "Recreational"
+      "property_type": "Recreational",
+      "photo_alts": [
+        "47495 Clipper St, Plymouth Twp, building exterior"
+      ]
     },
     {
       "slug": "1785-w-stadium-blvd-ann-arbor",
