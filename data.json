@@ -766,6 +766,30 @@
     },
     {
       "slug": "",
+      "year": "2026",
+      "property": "Retail sale, Detroit",
+      "subtitle": "Detroit, MI",
+      "client": "",
+      "client_industry": "",
+      "property_type": "Retail",
+      "side": "Seller",
+      "deal_type": "Sale",
+      "size": "972 SF",
+      "photos": [
+        "/uploads/deals/8700-mack-ave-detroit.webp"
+      ],
+      "photo_alts": [
+        "8700 Mack Ave, Detroit, MI, retail building exterior"
+      ],
+      "services": [
+        "disposition"
+      ],
+      "price": "$308,000",
+      "address": "8700 Mack Ave",
+      "rep_label": "Seller Representation"
+    },
+    {
+      "slug": "",
       "year": "2024",
       "property": "Warehouse lease, Livonia",
       "subtitle": "Livonia, MI",
