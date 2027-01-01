@@ -1112,25 +1112,6 @@
       ],
       "price": "",
       "address": "676-704 Airport Blvd"
-    },
-    {
-      "slug": "",
-      "year": "2025",
-      "property": "Warehouse lease, Belleville",
-      "subtitle": "Belleville, MI",
-      "client": "BankSupplies",
-      "client_industry": "",
-      "property_type": "Industrial",
-      "side": "Both",
-      "deal_type": "Sublease",
-      "size": "4,000 SF",
-      "photos": [],
-      "services": [
-        "tenant-representation",
-        "landlord-representation"
-      ],
-      "price": "",
-      "address": "43405-43460 I-94 N Service Dr #43430"
     }
   ],
   "client_logos": [
