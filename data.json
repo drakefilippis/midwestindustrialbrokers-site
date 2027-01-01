@@ -389,14 +389,19 @@
         "quote": "",
         "attribution": ""
       },
-      "photos": [],
+      "photos": [
+        "/uploads/deals/32131-industrial-dr-livonia.webp"
+      ],
       "services": [
         "acquisition",
         "buyer-representation"
       ],
       "price": "",
       "address": "32131 Industrial Drive",
-      "property_type": "Pharmaceutical R&D"
+      "property_type": "Pharmaceutical R&D",
+      "photo_alts": [
+        "32131 Industrial Dr, Livonia, building exterior"
+      ]
     },
     {
       "slug": "medical-investment-portfolio",
