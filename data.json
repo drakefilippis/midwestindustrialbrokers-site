@@ -720,7 +720,9 @@
         "quote": "",
         "attribution": ""
       },
-      "photos": [],
+      "photos": [
+        "/uploads/deals/3917-research-park-dr-ann-arbor.webp"
+      ],
       "services": [
         "landlord-representation"
       ],
@@ -728,7 +730,10 @@
       "address": "3917 Research Park Dr #B-7",
       "property_type": "Flex / Office",
       "rep_label": "Landlord Representation",
-      "skip_hero": true
+      "skip_hero": true,
+      "photo_alts": [
+        "3917 Research Park Dr, Ann Arbor, industrial flex building exterior"
+      ]
     },
     {
       "slug": "",
