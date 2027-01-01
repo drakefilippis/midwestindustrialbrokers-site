@@ -354,14 +354,19 @@
         "quote": "",
         "attribution": ""
       },
-      "photos": [],
+      "photos": [
+        "/uploads/deals/4301-highland-rd-waterford.webp"
+      ],
       "services": [
         "acquisition",
         "buyer-representation"
       ],
       "price": "",
       "address": "4301 Highland Rd",
-      "property_type": "R&D / Flex Industrial"
+      "property_type": "R&D / Flex Industrial",
+      "photo_alts": [
+        "4301 Highland Rd, Waterford, commercial building exterior"
+      ]
     },
     {
       "slug": "vios-compounding-livonia",
