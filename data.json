@@ -944,13 +944,18 @@
       "side": "Tenant",
       "deal_type": "Sublease",
       "size": "8,040 SF",
-      "photos": [],
+      "photos": [
+        "/uploads/deals/4130-varsity-dr-ann-arbor.webp"
+      ],
       "services": [
         "tenant-representation"
       ],
       "price": "",
       "price_note": "Sheet marked Release Sale Price: NO",
-      "address": "4130 Varsity Dr"
+      "address": "4130 Varsity Dr",
+      "photo_alts": [
+        "4130 Varsity Dr, Ann Arbor, industrial flex building exterior"
+      ]
     },
     {
       "slug": "",
