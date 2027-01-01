@@ -748,6 +748,30 @@
     {
       "slug": "",
       "year": "2026",
+      "property": "Industrial lease, Canton",
+      "subtitle": "Canton, MI",
+      "client": "",
+      "client_industry": "",
+      "property_type": "Industrial",
+      "side": "Tenant",
+      "deal_type": "Lease",
+      "size": "13,490 SF",
+      "photos": [
+        "/uploads/deals/8465-ronda-dr-canton.webp"
+      ],
+      "photo_alts": [
+        "8465 Ronda Dr, Canton, MI, industrial building exterior"
+      ],
+      "services": [
+        "tenant-representation"
+      ],
+      "price": "",
+      "address": "8465 Ronda Dr",
+      "rep_label": "Tenant Representation"
+    },
+    {
+      "slug": "",
+      "year": "2026",
       "property": "Industrial lease renewal, Canton",
       "subtitle": "Canton, MI",
       "client": "Restaurant Technologies",
