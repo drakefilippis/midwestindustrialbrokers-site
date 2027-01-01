@@ -1059,12 +1059,17 @@
       "side": "Seller",
       "deal_type": "Land Sale",
       "size": "0.54 AC",
-      "photos": [],
+      "photos": [
+        "/uploads/deals/41200-five-mile-rd-northville-twp.webp"
+      ],
       "services": [
         "disposition"
       ],
       "price": "$132,000",
-      "address": "41200 Five Mile Rd"
+      "address": "41200 Five Mile Rd",
+      "photo_alts": [
+        "41200 Five Mile Rd, Northville Twp, aerial parcel view"
+      ]
     },
     {
       "slug": "",
