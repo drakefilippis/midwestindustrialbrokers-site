@@ -875,12 +875,17 @@
       "side": "Tenant",
       "deal_type": "Lease",
       "size": "6,412 SF",
-      "photos": [],
+      "photos": [
+        "/uploads/deals/2350-green-rd-ann-arbor.webp"
+      ],
       "services": [
         "tenant-representation"
       ],
       "price": "",
-      "address": "2350 Green Rd"
+      "address": "2350 Green Rd",
+      "photo_alts": [
+        "2350 Green Rd, Ann Arbor, office building exterior"
+      ]
     },
     {
       "slug": "",
