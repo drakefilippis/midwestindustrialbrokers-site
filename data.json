@@ -1000,12 +1000,17 @@
       "side": "Landlord",
       "deal_type": "Lease",
       "size": "5,156 SF",
-      "photos": [],
+      "photos": [
+        "/uploads/deals/2015-w-stadium-blvd-ann-arbor.webp"
+      ],
       "services": [
         "landlord-representation"
       ],
       "price": "",
-      "address": "2015 W Stadium Blvd"
+      "address": "2015 W Stadium Blvd",
+      "photo_alts": [
+        "2015 W Stadium Blvd, Ann Arbor, retail building exterior"
+      ]
     },
     {
       "slug": "",
