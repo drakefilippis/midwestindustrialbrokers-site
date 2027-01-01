@@ -926,12 +926,17 @@
       "side": "Tenant",
       "deal_type": "Lease",
       "size": "5,000 SF",
-      "photos": [],
+      "photos": [
+        "/uploads/deals/40440-grand-river-ave-novi.webp"
+      ],
       "services": [
         "tenant-representation"
       ],
       "price": "",
-      "address": "40440 Grand River Ave #A8"
+      "address": "40440 Grand River Ave #A8",
+      "photo_alts": [
+        "40440 Grand River Ave, Novi, multi-tenant flex building exterior"
+      ]
     },
     {
       "slug": "",
@@ -1107,12 +1112,17 @@
       "side": "Landlord",
       "deal_type": "Lease",
       "size": "5,000 SF",
-      "photos": [],
+      "photos": [
+        "/uploads/deals/40440-grand-river-ave-novi.webp"
+      ],
       "services": [
         "landlord-representation"
       ],
       "price": "",
-      "address": "40440 Grand River Ave #A8"
+      "address": "40440 Grand River Ave #A8",
+      "photo_alts": [
+        "40440 Grand River Ave, Novi, multi-tenant flex building exterior"
+      ]
     },
     {
       "slug": "",
